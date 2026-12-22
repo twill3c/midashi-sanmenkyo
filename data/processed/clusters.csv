@@ -1,39 +1,33 @@
 outlet,guid,title,link,first_seen,cluster_id
-NHK,https://news.web.nhk/newsweb/na/nd-20261221de95062,来年度予算案 過去最大の総額150兆円超で調整,https://news.web.nhk/newsweb/na/nd-20261221de95062,2026-12-21T09:11:00Z,1
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/010/133000c,防衛省予算案、過去最大の10兆円超に　反撃能力強化、AI活用も,https://mainichi.jp/articles/20261221/k00/00m/010/133000c,2026-12-21T09:11:00Z,1
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/020/339000c,2027年度予算案の一般会計、150兆円超で調整　過去最大,https://mainichi.jp/articles/20261221/k00/00m/020/339000c,2026-12-21T19:12:00Z,1
-朝日新聞,http://www.asahi.com/articles/ASVDP7XD1VDPULFA033M.html?ref=rss,2027年度当初予算案の一般会計総額150兆円超、政府調整,http://www.asahi.com/articles/ASVDP7XD1VDPULFA033M.html?ref=rss,2026-12-22T01:36:00Z,1
-NHK,https://news.web.nhk/newsweb/na/nd-20261221de95395,天皇皇后両陛下 来年デンマークとルクセンブルクを訪問へ,https://news.web.nhk/newsweb/na/nd-20261221de95395,2026-12-22T01:36:00Z,2
-朝日新聞,http://www.asahi.com/articles/ASVDQ05GNVDQUTIL002M.html?ref=rss,両陛下、来年に欧州2カ国訪問で調整　デンマークとルクセンブルク,http://www.asahi.com/articles/ASVDQ05GNVDQUTIL002M.html?ref=rss,2026-12-22T01:36:00Z,2
-NHK,https://news.web.nhk/newsweb/na/nd-20261222de95448,千葉などでスリップ事故相次ぐ 路面凍結が原因か,https://news.web.nhk/newsweb/na/nd-20261222de95448,2026-12-22T01:36:00Z,3
-朝日新聞,http://www.asahi.com/articles/ASVDP7STVVDPUTNB001M.html?ref=rss,路面凍結の影響で第三京浜など通行止め　首都圏でスリップ事故相次ぐ,http://www.asahi.com/articles/ASVDP7STVVDPUTNB001M.html?ref=rss,2026-12-22T01:36:00Z,3
-朝日新聞,http://www.asahi.com/articles/ASVDP3GM2VDPTIPE01HM.html?ref=rss,起訴・不起訴の処分、福岡地検が一部をHPに掲載開始　全国初の運用,http://www.asahi.com/articles/ASVDP3GM2VDPTIPE01HM.html?ref=rss,2026-12-21T19:12:00Z,4
-毎日新聞,https://mainichi.jp/articles/20261222/k00/00m/310/022000c,福岡地検が処分結果をHP掲載　報道に公表の事件、運用は全国初,https://mainichi.jp/articles/20261222/k00/00m/310/022000c,2026-12-22T01:36:00Z,4
-NHK,https://news.web.nhk/newsweb/na/nd-20261221de94898,福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除,https://news.web.nhk/newsweb/na/nd-20261221de94898,2026-12-21T09:11:00Z,5
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/040/325000c,「特定帰還居住区域」初の避難指示解除　福島・双葉町の一部で,https://mainichi.jp/articles/20261221/k00/00m/040/325000c,2026-12-21T19:12:00Z,5
-朝日新聞,http://www.asahi.com/articles/ASVDP0D79VDPUCVL001M.html?ref=rss,憲法学者の樋口陽一さん死去　92歳　改憲論議、9条めぐり積極発言,http://www.asahi.com/articles/ASVDP0D79VDPUCVL001M.html?ref=rss,2026-12-21T02:20:00Z,6
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/040/317000c,憲法学者の樋口陽一さんが死去　92歳　東大・東北大名誉教授,https://mainichi.jp/articles/20261221/k00/00m/040/317000c,2026-12-21T19:12:00Z,6
-NHK,https://news.web.nhk/newsweb/na/nd-20261220de94722,福岡県議会 百条委員会 きょう藏内前議長の証人尋問,https://news.web.nhk/newsweb/na/nd-20261220de94722,2026-12-20T22:33:00Z,7
-朝日新聞,http://www.asahi.com/articles/ASVDN12R8VDNTIPE01HM.html?ref=rss,福岡県議会の「ドン」蔵内前議長へ証人尋問　金銭疑惑など何を語るか,http://www.asahi.com/articles/ASVDN12R8VDNTIPE01HM.html?ref=rss,2026-12-21T02:20:00Z,7
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/010/153000c,「福岡県議会のドン」蔵内勇夫氏への証人尋問始まる　百条委員会,https://mainichi.jp/articles/20261221/k00/00m/010/153000c,2026-12-21T09:11:00Z,7
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/010/162000c,福岡県内の民放5社、蔵内前議長の証人尋問ライブ配信　高い関心,https://mainichi.jp/articles/20261221/k00/00m/010/162000c,2026-12-21T09:11:00Z,7
-NHK,https://news.web.nhk/newsweb/na/nd-20261221de95107,教員の性暴力などの処分321人 過去最多　,https://news.web.nhk/newsweb/na/nd-20261221de95107,2026-12-21T09:11:00Z,8
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/100/011000c,公立学校の教職員　性犯罪や性暴力などの処分321人で過去最多,https://mainichi.jp/articles/20261221/k00/00m/100/011000c,2026-12-21T09:11:00Z,8
-毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/030/002000c,ウクライナ軍「交通を完全遮断」　露軍補給路のクリミア大橋攻撃,https://mainichi.jp/articles/20261221/k00/00m/030/002000c,2026-12-20T22:33:00Z,9
-朝日新聞,http://www.asahi.com/articles/ASVDN7JQGVDNSFVU2JBM.html?ref=rss,ウクライナ、クリミア橋を再攻撃　今回は鉄道部分「交通は完全遮断」,http://www.asahi.com/articles/ASVDN7JQGVDNSFVU2JBM.html?ref=rss,2026-12-21T02:20:00Z,9
-毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/050/288000c,「勢いとノリ」の裏に周到な奇策　立命大が甲子園ボウル3連覇,https://mainichi.jp/articles/20261220/k00/00m/050/288000c,2026-12-20T13:32:00Z,10
-朝日新聞,http://www.asahi.com/articles/ASVDN4CLYVDNUTQP007M.html?ref=rss,立命大が甲子園ボウル3連覇　スペシャルプレー駆使し、関学大を破る,http://www.asahi.com/articles/ASVDN4CLYVDNUTQP007M.html?ref=rss,2026-12-20T22:33:00Z,10
-NHK,https://news.web.nhk/newsweb/na/nd-20261220de94481,全国高校駅伝 女子 長野東が3連覇 大会新記録で【全結果】,https://news.web.nhk/newsweb/na/nd-20261220de94481,2026-12-20T06:36:00Z,11
-毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/050/051000c,長野東が3連覇　史上2校目の快挙　全国高校駅伝女子,https://mainichi.jp/articles/20261220/k00/00m/050/051000c,2026-12-20T06:36:00Z,11
-毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/050/052000c,3連覇の長野東、大会記録を30年ぶり更新　全国高校駅伝女子,https://mainichi.jp/articles/20261220/k00/00m/050/052000c,2026-12-20T06:36:00Z,11
-朝日新聞,http://www.asahi.com/articles/ASVDN2SLDVDNPTQP003M.html?ref=rss,長野東が女子初の1時間5分台、史上2校目の3連覇　全国高校駅伝,http://www.asahi.com/articles/ASVDN2SLDVDNPTQP003M.html?ref=rss,2026-12-20T13:32:00Z,11
-NHK,https://news.web.nhk/newsweb/na/nd-20261220de94495,全国高校駅伝 男子 埼玉栄が優勝 39年ぶり2回目【全結果】,https://news.web.nhk/newsweb/na/nd-20261220de94495,2026-12-20T06:36:00Z,12
-毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/050/135000c,埼玉栄が優勝　39年ぶり2回目　全国高校駅伝男子,https://mainichi.jp/articles/20261220/k00/00m/050/135000c,2026-12-20T06:36:00Z,12
-朝日新聞,http://www.asahi.com/articles/ASVDN310LVDNPTQP002M.html?ref=rss,埼玉栄が39年ぶり2度目の優勝、最終区で粘る　全国高校駅伝・男子,http://www.asahi.com/articles/ASVDN310LVDNPTQP002M.html?ref=rss,2026-12-20T13:32:00Z,12
-毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/050/268000c,39年ぶり優勝の埼玉栄、選手が前日に見た「宝物」　高校駅伝,https://mainichi.jp/articles/20261220/k00/00m/050/268000c,2026-12-20T13:32:00Z,12
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/010/308000c,衆院定数31削減法案、22日審議入り　与党は23日成立目指す,https://mainichi.jp/articles/20261221/k00/00m/010/308000c,2026-12-21T19:12:00Z,1
+NHK,https://news.web.nhk/newsweb/na/nd-20261222de95490,衆院定数削減法案 参院特別委で審議入り 与野党が論戦,https://news.web.nhk/newsweb/na/nd-20261222de95490,2026-12-22T09:10:00Z,1
+NHK,https://news.web.nhk/newsweb/na/nd-20261222de95632,知床沖での観光船沈没事故 船体の受け取り 運航会社社長が拒否,https://news.web.nhk/newsweb/na/nd-20261222de95632,2026-12-22T09:10:00Z,2
+毎日新聞,https://mainichi.jp/articles/20261222/k00/00m/040/171000c,知床沈没事故、運航会社社長が船体受け取りを拒否の意向,https://mainichi.jp/articles/20261222/k00/00m/040/171000c,2026-12-22T09:10:00Z,2
+NHK,https://news.web.nhk/newsweb/na/nd-20261221de95062,来年度予算案 過去最大の総額150兆円超で調整,https://news.web.nhk/newsweb/na/nd-20261221de95062,2026-12-21T09:11:00Z,3
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/010/133000c,防衛省予算案、過去最大の10兆円超に　反撃能力強化、AI活用も,https://mainichi.jp/articles/20261221/k00/00m/010/133000c,2026-12-21T09:11:00Z,3
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/020/339000c,2027年度予算案の一般会計、150兆円超で調整　過去最大,https://mainichi.jp/articles/20261221/k00/00m/020/339000c,2026-12-21T19:12:00Z,3
+朝日新聞,http://www.asahi.com/articles/ASVDP7XD1VDPULFA033M.html?ref=rss,2027年度当初予算案の一般会計総額150兆円超、政府調整,http://www.asahi.com/articles/ASVDP7XD1VDPULFA033M.html?ref=rss,2026-12-22T01:36:00Z,3
+NHK,https://news.web.nhk/newsweb/na/nd-20261221de95395,天皇皇后両陛下 来年デンマークとルクセンブルクを訪問へ,https://news.web.nhk/newsweb/na/nd-20261221de95395,2026-12-22T01:36:00Z,4
+朝日新聞,http://www.asahi.com/articles/ASVDQ05GNVDQUTIL002M.html?ref=rss,両陛下、来年に欧州2カ国訪問で調整　デンマークとルクセンブルク,http://www.asahi.com/articles/ASVDQ05GNVDQUTIL002M.html?ref=rss,2026-12-22T01:36:00Z,4
+NHK,https://news.web.nhk/newsweb/na/nd-20261222de95448,千葉などでスリップ事故相次ぐ 路面凍結が原因か,https://news.web.nhk/newsweb/na/nd-20261222de95448,2026-12-22T01:36:00Z,5
+朝日新聞,http://www.asahi.com/articles/ASVDP7STVVDPUTNB001M.html?ref=rss,路面凍結の影響で第三京浜など通行止め　首都圏でスリップ事故相次ぐ,http://www.asahi.com/articles/ASVDP7STVVDPUTNB001M.html?ref=rss,2026-12-22T01:36:00Z,5
+朝日新聞,http://www.asahi.com/articles/ASVDP3GM2VDPTIPE01HM.html?ref=rss,起訴・不起訴の処分、福岡地検が一部をHPに掲載開始　全国初の運用,http://www.asahi.com/articles/ASVDP3GM2VDPTIPE01HM.html?ref=rss,2026-12-21T19:12:00Z,6
+毎日新聞,https://mainichi.jp/articles/20261222/k00/00m/310/022000c,福岡地検が処分結果をHP掲載　報道に公表の事件、運用は全国初,https://mainichi.jp/articles/20261222/k00/00m/310/022000c,2026-12-22T01:36:00Z,6
+NHK,https://news.web.nhk/newsweb/na/nd-20261221de94898,福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除,https://news.web.nhk/newsweb/na/nd-20261221de94898,2026-12-21T09:11:00Z,7
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/040/325000c,「特定帰還居住区域」初の避難指示解除　福島・双葉町の一部で,https://mainichi.jp/articles/20261221/k00/00m/040/325000c,2026-12-21T19:12:00Z,7
+朝日新聞,http://www.asahi.com/articles/ASVDP0D79VDPUCVL001M.html?ref=rss,憲法学者の樋口陽一さん死去　92歳　改憲論議、9条めぐり積極発言,http://www.asahi.com/articles/ASVDP0D79VDPUCVL001M.html?ref=rss,2026-12-21T02:20:00Z,8
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/040/317000c,憲法学者の樋口陽一さんが死去　92歳　東大・東北大名誉教授,https://mainichi.jp/articles/20261221/k00/00m/040/317000c,2026-12-21T19:12:00Z,8
+NHK,https://news.web.nhk/newsweb/na/nd-20261220de94722,福岡県議会 百条委員会 きょう藏内前議長の証人尋問,https://news.web.nhk/newsweb/na/nd-20261220de94722,2026-12-20T22:33:00Z,9
+朝日新聞,http://www.asahi.com/articles/ASVDN12R8VDNTIPE01HM.html?ref=rss,福岡県議会の「ドン」蔵内前議長へ証人尋問　金銭疑惑など何を語るか,http://www.asahi.com/articles/ASVDN12R8VDNTIPE01HM.html?ref=rss,2026-12-21T02:20:00Z,9
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/010/153000c,「福岡県議会のドン」蔵内勇夫氏への証人尋問始まる　百条委員会,https://mainichi.jp/articles/20261221/k00/00m/010/153000c,2026-12-21T09:11:00Z,9
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/010/162000c,福岡県内の民放5社、蔵内前議長の証人尋問ライブ配信　高い関心,https://mainichi.jp/articles/20261221/k00/00m/010/162000c,2026-12-21T09:11:00Z,9
+NHK,https://news.web.nhk/newsweb/na/nd-20261221de95107,教員の性暴力などの処分321人 過去最多　,https://news.web.nhk/newsweb/na/nd-20261221de95107,2026-12-21T09:11:00Z,10
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/100/011000c,公立学校の教職員　性犯罪や性暴力などの処分321人で過去最多,https://mainichi.jp/articles/20261221/k00/00m/100/011000c,2026-12-21T09:11:00Z,10
+毎日新聞,https://mainichi.jp/articles/20261221/k00/00m/030/002000c,ウクライナ軍「交通を完全遮断」　露軍補給路のクリミア大橋攻撃,https://mainichi.jp/articles/20261221/k00/00m/030/002000c,2026-12-20T22:33:00Z,11
+朝日新聞,http://www.asahi.com/articles/ASVDN7JQGVDNSFVU2JBM.html?ref=rss,ウクライナ、クリミア橋を再攻撃　今回は鉄道部分「交通は完全遮断」,http://www.asahi.com/articles/ASVDN7JQGVDNSFVU2JBM.html?ref=rss,2026-12-21T02:20:00Z,11
+毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/050/288000c,「勢いとノリ」の裏に周到な奇策　立命大が甲子園ボウル3連覇,https://mainichi.jp/articles/20261220/k00/00m/050/288000c,2026-12-20T13:32:00Z,12
+朝日新聞,http://www.asahi.com/articles/ASVDN4CLYVDNUTQP007M.html?ref=rss,立命大が甲子園ボウル3連覇　スペシャルプレー駆使し、関学大を破る,http://www.asahi.com/articles/ASVDN4CLYVDNUTQP007M.html?ref=rss,2026-12-20T22:33:00Z,12
 NHK,https://news.web.nhk/newsweb/na/nd-20261220de94520,佐賀県知事選挙 現職の山口祥義氏が4回目の当選確実【速報】　,https://news.web.nhk/newsweb/na/nd-20261220de94520,2026-12-20T13:32:00Z,13
 毎日新聞,https://mainichi.jp/articles/20261219/k00/00m/010/035000c,佐賀知事選　現職の山口祥義氏が4選確実　保守分裂一騎打ち制す,https://mainichi.jp/articles/20261219/k00/00m/010/035000c,2026-12-20T13:32:00Z,13
-毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/050/138000c,「自分の夢にうそつきたくない」　カブス移籍の伊藤大海投手,https://mainichi.jp/articles/20261220/k00/00m/050/138000c,2026-12-20T06:36:00Z,14
-朝日新聞,http://www.asahi.com/articles/ASVDN3CHDVDNUTQP015M.html?ref=rss,自分の夢にうそはつけない　大リーグ挑戦の伊藤大海投手　決意と涙と,http://www.asahi.com/articles/ASVDN3CHDVDNUTQP015M.html?ref=rss,2026-12-20T13:32:00Z,14
-朝日新聞,http://www.asahi.com/articles/ASVDN4DVNVDNUCVL003M.html?ref=rss,M―1グランプリ2026優勝は豪快キャプテン　熱いツッコミで笑い,http://www.asahi.com/articles/ASVDN4DVNVDNUCVL003M.html?ref=rss,2026-12-20T13:32:00Z,15
-毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/200/292000c,M－1グランプリ、優勝は豪快キャプテン　2019年結成,https://mainichi.jp/articles/20261220/k00/00m/200/292000c,2026-12-20T13:32:00Z,15
+朝日新聞,http://www.asahi.com/articles/ASVDN4DVNVDNUCVL003M.html?ref=rss,M―1グランプリ2026優勝は豪快キャプテン　熱いツッコミで笑い,http://www.asahi.com/articles/ASVDN4DVNVDNUCVL003M.html?ref=rss,2026-12-20T13:32:00Z,14
+毎日新聞,https://mainichi.jp/articles/20261220/k00/00m/200/292000c,M－1グランプリ、優勝は豪快キャプテン　2019年結成,https://mainichi.jp/articles/20261220/k00/00m/200/292000c,2026-12-20T13:32:00Z,14
